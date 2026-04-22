@@ -1,17 +1,17 @@
 # Atlas Barbershop
 
-Modern portfolio landing page for a premium barbershop concept, built with plain HTML, CSS, and JavaScript.
+Premium portfolio landing page for a modern barbershop concept, built with plain HTML, CSS, and JavaScript.
 
 ## Overview
 
-This project was designed as a clean, professional portfolio piece with:
+This project was designed to feel polished, minimal, and conversion-focused:
 
-- a compact hero section
+- compact hero with a strong visual
 - services with clear pricing
-- a short brand story
-- a contact section with Lisbon details
+- short brand story based in Lisbon
+- contact section with location and opening hours
 - social links and footer copyright
-- subtle scroll and hover animations
+- subtle hover and reveal animations
 
 ## Tech Stack
 
@@ -34,16 +34,24 @@ Open `index.html` in your browser.
 
 If you want a local server, use any static server tool of your choice.
 
-## Deployment
+## GitHub Pages
 
-You can deploy this project with GitHub Pages:
+To publish the site on GitHub Pages:
 
-1. Push the repository to GitHub.
-2. Open the repository settings.
-3. Go to `Pages`.
-4. Set the source to the `main` branch.
-5. Choose the root folder `/`.
-6. Save and wait for GitHub to build the site.
+1. Open the repository on GitHub.
+2. Go to `Settings`.
+3. Open `Pages`.
+4. Under `Build and deployment`, choose `Deploy from a branch`.
+5. Select the `main` branch and the root folder `/`.
+6. Save and wait for the site to build.
+
+## Suggested Repository Description
+
+`Premium barbershop landing page built with HTML, CSS, and JavaScript.`
+
+## Suggested Tags
+
+`portfolio`, `landing-page`, `barbershop`, `html`, `css`, `javascript`, `github-pages`
 
 ## Credits
 
